@@ -1,6 +1,6 @@
 # greenhouse-cli
 
-Zero-dependency Bun/TypeScript CLI for Greenhouse's public Job Board API (`boards-api.greenhouse.io`).
+Zero-runtime-dependency Bun/TypeScript CLI for Greenhouse's public Job Board API (`boards-api.greenhouse.io`). Development dependencies (`typescript`, `@types/bun`) are used only for local typechecking and tests.
 
 ## Usage
 
